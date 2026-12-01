@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='utf-8'?>
+<document xmlns:cache="https://open.law/schemas/cache" xmlns:citations="https://open.law/schemas/citations" xmlns:macro="https://open.law/schemas/macro" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsl="http://www.w3.org/1999/XSL/Transform" xmlns="https://open.law/schemas/library" xmlns:codified="https://open.law/schemas/codified" xmlns:codify="https://open.law/schemas/codify" xmlns:xi="http://www.w3.org/2001/XInclude" id="Editor Action 2026-12-01">
+  <meta>
+    <effective>2026-12-01</effective>
+    <history>
+      <adopted>2026-12-01</adopted>
+    </history>
+  </meta>
+  <codify:replace-or-insert history="false" doc="Code of Maryland Regulations" path="04|01|01|.02" codified:replace-or-insert-action="replace" codified:doc="Code of Maryland Regulations" codified:path="04|01|01|.02">
+    <section>
+      <prefix>Regulation</prefix>
+      <num>.02</num>
+      <heading>Definitions.</heading>
+      <para>
+        <num>A.</num>
+        <text>“Act” means State Government Article, §§<cite doc="Md. Code" path="gsg|10-611">10-611</cite>—<cite doc="Md. Code" path="gsg|10-630">10-630</cite>, Annotated Code of Maryland.</text>
+      </para>
+      <para>
+        <num>B.</num>
+        <text>“Applicant” means a person requesting disclosure of public records. CHANGE HERE!</text>
+      </para>
+      <para>
+        <num>C.</num>
+        <text>“Custodian” means an authorized person employed by the Department having personal custody and control of public records of the Department.</text>
+      </para>
+      <para>
+        <num>D.</num>
+        <text>“Department” means the Department of General Services.</text>
+      </para>
+      <para>
+        <num>E.</num>
+        <text>“Official custodian” means the person who is responsible for the maintenance, care, and keeping of the public records of the Department. Unless otherwise provided by law, the Secretary is the official custodian of the Department's records.</text>
+      </para>
+      <para>
+        <num>F.</num>
+        <text>“Public records” means all paper, correspondence, forms, books, photographs, photostats, films, microfilms, sound recordings, maps, drawings, or other written documents, regardless of physical form or characteristics. Public records includes all copies made or received by the Department in connection with the transaction of public business and includes the salaries of all employees of the Department.</text>
+      </para>
+      <para>
+        <num>G.</num>
+        <text>“Secretary” means the Secretary of General Services.</text>
+      </para>
+      <para>
+        <num>H.</num>
+        <text>“Working day” means a day other than Saturday, Sunday, or State holiday.</text>
+      </para>
+      <para>
+        <num>I.</num>
+        <text>“Written documents” means all books, papers, maps, photographs, cards, tapes, recordings, computerized records, and other documentary materials, regardless of physical form or characteristics.</text>
+      </para>
+    </section>
+  </codify:replace-or-insert>
+</document>
