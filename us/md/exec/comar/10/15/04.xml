@@ -2901,7 +2901,7 @@
         </para>
         <para>
           <num>(b)</num>
-          <text>$100,000 or less of sales other than foods processed under §§E and F of this regulation;</text>
+          <text>$50,000 or less of sales other than foods processed under §§E and F of this regulation;</text>
         </para>
       </para>
       <para>
@@ -3042,7 +3042,7 @@
       <text>An individual licensed in accordance with this regulation may weigh, label, store, and distribute cheese that:</text>
       <para>
         <num>(1)</num>
-        <text>Is made on a licensed dairy facility using only the raw milk produced by the herd on the dairy farm licensed by the Department; and</text>
+        <text>Is made on a licensed out-of-State dairy facility using only the raw milk produced by the herd on the dairy farm licensed by the Department; and</text>
       </para>
       <para>
         <num>(2)</num>
@@ -3063,7 +3063,6 @@
     </para>
     <annotations>
       <annotation app="2026-01-05" doc="Maryland Register, Volume 52, Issue 26" eff="2026-01-05" path="regulations|final|25-202-F" target-path="10|15|04|.15" type="History" display="false"/>
-      <annotation app="2026-11-23" doc="Maryland Register, Volume 53, Issue 23" eff="2026-11-23" path="regulations|final|26-146-F" target-path="10|15|04|.15" type="History" display="false"/>
     </annotations>
   </section>
   <section cache:ref-path="10|15|04|.16">
@@ -3900,8 +3899,7 @@
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2014-01-06"><cite path="|10|15|04|.23|G.">Regulation .23G</cite> amended effective January 6, 2014 (40:26 Md. R. 2163)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2016-02-15"><cite path="|10|15|04|.28|C.">Regulation .28C</cite> amended effective February 15, 2016 (43:3 Md. R. 272)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2024-08-05" discontinuity="true">Chapter revised effective August 5, 2024 (51:15 Md. R. 708)</annotation>
-    <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2026-11-23">Regulation 15A, B, F amended effective January 5, 2026 (52:26 Md. R. 1309); November 23, 2026 (53:23 Md. R. 1167)</annotation>
-    <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2026-11-23"><cite path="|10|15|04|.15|B.">Regulation .15B</cite>, F amended effective November 23, 2026 (53:23 Md. R. 1167)</annotation>
+    <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2026-01-05">Regulation 15A, B, F amended effective January 5, 2026 (52:26 Md. R. 1309)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2026-01-05"><cite path="|10|15|04|.16|A.">Regulation .16A</cite>, C amended effective January 5, 2026 (52:26 Md. R. 1309)</annotation>
     <annotation app="2026-01-05" doc="Maryland Register, Volume 52, Issue 26" eff="2026-01-05" path="regulations|final|25-202-F" target-path="10|15|04|annos" type="History" display="false"/>
   </annotations>
