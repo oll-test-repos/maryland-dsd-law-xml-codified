@@ -6,47 +6,12 @@
       <adopted>2026-12-01</adopted>
     </history>
   </meta>
-  <codify:replace-or-insert history="false" doc="Code of Maryland Regulations" path="04|01|01|.02" codified:replace-or-insert-action="replace" codified:doc="Code of Maryland Regulations" codified:path="04|01|01|.02">
+  <codify:replace-or-insert history="false" doc="Code of Maryland Regulations" path="04|01|01|.01" codified:replace-or-insert-action="replace" codified:doc="Code of Maryland Regulations" codified:path="04|01|01|.01">
     <section>
       <prefix>Regulation</prefix>
-      <num>.02</num>
-      <heading>Definitions.</heading>
-      <para>
-        <num>A.</num>
-        <text>“Act” means State Government Article, §§<cite doc="Md. Code" path="gsg|10-611">10-611</cite>—<cite doc="Md. Code" path="gsg|10-630">10-630</cite>, Annotated Code of Maryland.</text>
-      </para>
-      <para>
-        <num>B.</num>
-        <text>“Applicant” means a person requesting disclosure of public records. CHANGE HERE!</text>
-      </para>
-      <para>
-        <num>C.</num>
-        <text>“Custodian” means an authorized person employed by the Department having personal custody and control of public records of the Department.</text>
-      </para>
-      <para>
-        <num>D.</num>
-        <text>“Department” means the Department of General Services.</text>
-      </para>
-      <para>
-        <num>E.</num>
-        <text>“Official custodian” means the person who is responsible for the maintenance, care, and keeping of the public records of the Department. Unless otherwise provided by law, the Secretary is the official custodian of the Department's records.</text>
-      </para>
-      <para>
-        <num>F.</num>
-        <text>“Public records” means all paper, correspondence, forms, books, photographs, photostats, films, microfilms, sound recordings, maps, drawings, or other written documents, regardless of physical form or characteristics. Public records includes all copies made or received by the Department in connection with the transaction of public business and includes the salaries of all employees of the Department.</text>
-      </para>
-      <para>
-        <num>G.</num>
-        <text>“Secretary” means the Secretary of General Services.</text>
-      </para>
-      <para>
-        <num>H.</num>
-        <text>“Working day” means a day other than Saturday, Sunday, or State holiday.</text>
-      </para>
-      <para>
-        <num>I.</num>
-        <text>“Written documents” means all books, papers, maps, photographs, cards, tapes, recordings, computerized records, and other documentary materials, regardless of physical form or characteristics.</text>
-      </para>
+      <num>.01</num>
+      <heading>General.</heading>
+      <text>These regulations set out procedures for filing requests with the Department of General Services for the inspection and copying of records under State Government Article, §§<cite doc="Md. Code" path="gsg|10-611">10-611</cite>—<cite doc="Md. Code" path="gsg|10-630">10-630</cite>, Annotated Code of Maryland. It is the policy of the Department to facilitate public access to the records of the Department, when that access is allowed by law, by minimizing costs and time delays to persons requesting information. CHANGE</text>
     </section>
   </codify:replace-or-insert>
 </document>
