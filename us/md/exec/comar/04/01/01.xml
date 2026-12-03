@@ -32,7 +32,7 @@
     </para>
     <para>
       <num>D.</num>
-      <text>“Department” means the Department of General Services.</text>
+      <text>“Department” means the Department of General Services. REGISTER 53-23 CHANGE</text>
     </para>
     <para>
       <num>E.</num>
@@ -54,7 +54,9 @@
       <num>I.</num>
       <text>“Written documents” means all books, papers, maps, photographs, cards, tapes, recordings, computerized records, and other documentary materials, regardless of physical form or characteristics.</text>
     </para>
-    <annotations/>
+    <annotations>
+      <annotation app="2026-12-13" doc="Maryland Register, Volume 53, Issue 23" eff="2026-12-13" path="regulations|final|101-01-F" target-path="04|01|01|.02" type="History" display="false"/>
+    </annotations>
   </section>
   <section>
     <prefix>Regulation</prefix>
