@@ -7,10 +7,11 @@
     <prefix>Regulation</prefix>
     <num>.01</num>
     <heading>General.</heading>
-    <text>These regulations set out procedures for filing requests with the Department of General Services for the inspection and copying of records under State Government Article, §§<cite doc="Md. Code" path="gsg|10-611">10-611</cite>—<cite doc="Md. Code" path="gsg|10-630">10-630</cite>, Annotated Code of Maryland. It is the policy of the Department to facilitate public access to the records of the Department, when that access is allowed by law, by minimizing costs and time delays to persons requesting information. CHANGE</text>
+    <text>These regulations set out procedures for filing requests with the Department of General Services for the inspection and copying of records under State Government Article, §§<cite doc="Md. Code" path="gsg|10-611">10-611</cite>—<cite doc="Md. Code" path="gsg|10-630">10-630</cite>, Annotated Code of Maryland. It is the policy of the Department to facilitate public access to the records of the Department, when that access is allowed by law, by minimizing costs and time delays to persons requesting information. CHANGE IS HERE!!!!</text>
     <annotations>
       <annotation app="2026-11-28" doc="Editor Action 2026-11-28" eff="2026-11-28" path="" target-path="04|01|01|.01" type="History" display="false"/>
       <annotation app="2026-12-01" doc="Editor Action 2026-12-01" eff="2026-12-01" path="" target-path="04|01|01|.01" type="History" display="false"/>
+      <annotation app="2026-12-03" doc="Editor Action 2026-12-03" eff="2026-12-03" path="" target-path="04|01|01|.01" type="History" display="false"/>
     </annotations>
   </section>
   <section>
@@ -23,15 +24,15 @@
     </para>
     <para>
       <num>B.</num>
-      <text>“Applicant” means a person requesting disclosure of public records. CHANGE HERE!</text>
+      <text>“Applicant” means a person requesting disclosure of public records.</text>
     </para>
     <para>
       <num>C.</num>
-      <text>“Custodian” means an authorized person employed by the Department having personal custody and control of public records of the Department. ANOTHER CHNAGE HERE!</text>
+      <text>“Custodian” means an authorized person employed by the Department having personal custody and control of public records of the Department.</text>
     </para>
     <para>
       <num>D.</num>
-      <text>“Department” means the Department of General Services. ANOTHER CHANGE</text>
+      <text>“Department” means the Department of General Services.</text>
     </para>
     <para>
       <num>E.</num>
@@ -53,9 +54,7 @@
       <num>I.</num>
       <text>“Written documents” means all books, papers, maps, photographs, cards, tapes, recordings, computerized records, and other documentary materials, regardless of physical form or characteristics.</text>
     </para>
-    <annotations>
-      <annotation app="2026-12-02" doc="Editor Action 2026-12-02" eff="2026-12-02" path="" target-path="04|01|01|.02" type="History" display="false"/>
-    </annotations>
+    <annotations/>
   </section>
   <section>
     <prefix>Regulation</prefix>

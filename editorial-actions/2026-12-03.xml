@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<document xmlns:cache="https://open.law/schemas/cache" xmlns:citations="https://open.law/schemas/citations" xmlns:macro="https://open.law/schemas/macro" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsl="http://www.w3.org/1999/XSL/Transform" xmlns="https://open.law/schemas/library" xmlns:codified="https://open.law/schemas/codified" xmlns:codify="https://open.law/schemas/codify" xmlns:xi="http://www.w3.org/2001/XInclude" id="Editor Action 2026-12-03">
+  <meta>
+    <effective>2026-12-03</effective>
+    <history>
+      <adopted>2026-12-03</adopted>
+    </history>
+  </meta>
+  <codify:replace-or-insert history="false" doc="Code of Maryland Regulations" path="04|01|01|.01" codified:replace-or-insert-action="replace" codified:doc="Code of Maryland Regulations" codified:path="04|01|01|.01">
+    <section>
+      <prefix>Regulation</prefix>
+      <num>.01</num>
+      <heading>General.</heading>
+      <text>These regulations set out procedures for filing requests with the Department of General Services for the inspection and copying of records under State Government Article, §§<cite doc="Md. Code" path="gsg|10-611">10-611</cite>—<cite doc="Md. Code" path="gsg|10-630">10-630</cite>, Annotated Code of Maryland. It is the policy of the Department to facilitate public access to the records of the Department, when that access is allowed by law, by minimizing costs and time delays to persons requesting information. CHANGE IS HERE!!!!</text>
+    </section>
+  </codify:replace-or-insert>
+</document>
